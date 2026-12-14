@@ -264,7 +264,7 @@ const rules=[
  ['UK hosted','Customer data held in the UK, with audit trails for every decision and payment.']
 ];
 const contact=[['Email','<a href="mailto:hello@alderleyft.com">hello@alderleyft.com</a>'],['Registered office','20 Wenlock Road, London N1 7GU']];
-const legal='<span>Alderley Financial Technology Limited · Registered in England and Wales, company no. 17630362 · Registered office: 20 Wenlock Road, London N1 7GU</span><span>© 2026 Alderley Financial Technology Limited</span>';
+const legal='<span>Alderley Financial Technology Limited · Registered in England and Wales, company no. 17630362 · Registered office: 20 Wenlock Road, London N1 7GU</span><span>© 2026 Alderley Financial Technology Limited · <a href="/privacy.html">Privacy notice</a></span>';
 document.querySelectorAll('[data-reg]').forEach(e=>e.innerHTML=reg.map(c=>`<div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${c[0]}"/></svg><h3>${c[1]}</h3><p>${c[2]}</p></div>`).join(''));
 document.querySelector('[data-comps]').innerHTML=comps.map((c,i)=>`<section class="band comp ${i%2?'white':''}" id="c-${c[0]}"><div class="wrap split"><div class="ctitle"><span class="role">${c[2]}</span><h2>${c[1]}</h2><p class="lead">${c[3]}</p></div><dl class="feats">${c[4].map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('')}</dl></div></section>`).join('');
 document.querySelectorAll('[data-rules]').forEach(e=>e.innerHTML=rules.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span></li>`).join(''));
